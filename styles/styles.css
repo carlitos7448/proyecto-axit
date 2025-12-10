@@ -1,0 +1,352 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #fff;
+    color: #0a0a0a;
+}
+
+.logo {
+    width: 45px;
+}
+
+.btn-green {
+    background: #00ffb3;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-outline {
+    border: 2px solid #0e1a2b;
+    padding: 10px 25px;
+    background: none;
+    cursor: pointer;
+}
+
+.hero {
+    background-image: url("../assets/images/banner-bk.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 40px 80px 120px 80px;
+    color: white;
+    position: relative;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.55);
+}
+
+.hero > * {
+    position: relative;
+}
+
+.hero-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.early {
+    color: white;
+    text-decoration: none;
+}
+
+.hero-content {
+    margin-top: 80px;
+    max-width: 480px;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    margin-bottom: 25px;
+    opacity: 0.8;
+}
+
+
+/* ICON FEATURES */
+.features {
+    padding: 5% 100px;
+    text-align: center;
+}
+
+.features h2 {
+    font-size: 18px;
+    margin-bottom: 50px;
+}
+
+.feature-boxes {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.feature img {
+    width: 80px;
+    margin-bottom: 20px;
+}
+
+
+/* TAKE A LOOK */
+.terceraseccion {
+    position: relative;
+    padding-bottom: 120px;
+}
+
+.terceraseccion::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 85%;
+    background: rgb(59, 223, 168);
+    z-index: -1;
+    clip-path: polygon(0 40%, 100% 10%, 100% 100%, 0% 100%);
+}
+
+.tercera {
+    padding: 60px 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.tercerotexto {
+    max-width: 450px;
+}
+
+.tercerotexto h2 {
+    font-size: 30px;
+}
+
+.tercerotexto p {
+    font-size: 15px;
+}
+
+.botonterceraseccion {
+    text-decoration: none;
+    font-size: 15px;
+    color: #fff;
+    background-color: rgb(24, 44, 118);
+    padding: 10px 15px;
+    border-radius: 15px;
+    font-weight: bold;
+    margin-top: 20px;
+    display: inline-block;
+}
+
+.terceraimagen img {
+    width: 380px;
+}
+
+.terceracuarta {
+    margin: 200px 100px 80px 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.terceracuartatexto {
+    max-width: 450px;
+}
+
+.cuartaimagen img {
+    width: 380px;
+}
+
+
+/* PRICING */
+.pricing {
+    padding: 80px;
+    text-align: center;
+}
+
+.pricing-boxes {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+    gap: 30px;
+}
+
+.price {
+    width: 260px;
+    padding: 35px;
+    border-radius: 10px;
+    background: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.12);
+}
+
+.price.active {
+    background: #0e1a2b;
+    color: white;
+}
+
+.price ul {
+    list-style: none;
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+
+/* BRANDS */
+.brands {
+    background: #f7f7f7;
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+}
+
+.brands img {
+    width: 90px;
+    opacity: 0.7;
+}
+
+
+/* CONTACT */
+.contact {
+    background-image: url("../assets/images/contact-bk.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 80px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.contact-info {
+    max-width: 350px;
+}
+
+.contact-info h2 {
+    margin-bottom: 15px;
+}
+
+.contact-form {
+    width: 400px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #00ffb3;
+    background: none;
+    color: white;
+}
+
+.contact-form textarea {
+    height: 120px;
+}
+
+
+/* FOOTER */
+.footer {
+    background: #0e1a2b;
+    padding: 50px 120px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #f2f2f2;
+}
+
+.footer-social img {
+    width: 30px;
+    margin-left: 20px;
+    opacity: 0.8;
+    transition: 0.2s ease;
+}
+
+.footer-social img:hover {
+    opacity: 1;
+}
+
+
+/* MEDIA QUERIES */
+@media (max-width: 1024px) {
+    .tercera,
+    .terceracuarta {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+    }
+
+    .terceraimagen img,
+    .cuartaimagen img {
+        width: 320px;
+    }
+
+    .pricing-boxes {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .contact {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .contact-form {
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        padding: 40px 40px 120px 40px;
+    }
+
+    .features {
+        padding: 40px;
+    }
+
+    .feature-boxes {
+        flex-direction: column;
+    }
+
+    .pricing {
+        padding: 40px;
+    }
+
+    .brands {
+        flex-wrap: wrap;
+    }
+
+    .footer {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .contact {
+        padding: 40px;
+    }
+
+    .footer {
+        padding: 30px;
+    }
+}
